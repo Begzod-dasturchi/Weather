@@ -1,0 +1,35 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    background-color: powderblue;
+}
+#inp{
+    width: 200px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0px 0px 10px rgb(136, 130, 130);
+}
+#btn{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: blanchedalmond;
+    box-shadow: 0px 0px 10px rgb(136, 130, 130);
+}
+.result{
+    border: 2px solid white;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgb(132, 130, 130);
+    padding: 20px;
+    background-color: white;
+    width: 150px;
+    
+
+}
+.hidden{
+    display: none;
+}
